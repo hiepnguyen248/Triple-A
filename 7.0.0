@@ -1,0 +1,9 @@
+Collecting robotframework
+  Downloading robotframework-7.4.2-py3-none-any.whl.metadata (7.6 kB)
+Downloading robotframework-7.4.2-py3-none-any.whl (807 kB)
+   ---------------------------------------- 807.1/807.1 kB 7.1 MB/s  0:00:00
+Installing collected packages: robotframework
+Successfully installed robotframework-7.4.2
+
+[notice] A new release of pip is available: 25.3 -> 26.1.2
+[notice] To update, run: D:\AIAgent\Triple-A\venv\Scripts\python.exe -m pip install --upgrade pip

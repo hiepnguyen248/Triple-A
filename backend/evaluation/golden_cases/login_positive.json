@@ -1,0 +1,43 @@
+{
+  "id": "login_positive",
+  "suite_name": "Login_Positive_Suite",
+  "description": "Positive login flow generated from a Codebeamer-style test item.",
+  "test_items": [
+    {
+      "id": 101,
+      "name": "Valid user can log in",
+      "summary": "Verify that a valid user can log in successfully.",
+      "description": "Open login page, submit valid credentials, and verify dashboard is visible.",
+      "test_steps": [
+        { "action": "Open the login page", "expected": "Login page is displayed" },
+        { "action": "Submit valid credentials", "expected": "User is authenticated" },
+        { "action": "Verify dashboard is displayed", "expected": "Dashboard is visible" }
+      ],
+      "expected_results": "Dashboard is visible after login."
+    }
+  ],
+  "keyword_records": [
+    {
+      "keyword_name": "Open Login Page",
+      "arguments": [],
+      "argument_count": 0,
+      "source": "web_keywords.resource",
+      "file_path": "resources/web_keywords.resource"
+    },
+    {
+      "keyword_name": "Submit Login Credentials",
+      "arguments": ["${username}", "${password}"],
+      "argument_count": 2,
+      "source": "web_keywords.resource",
+      "file_path": "resources/web_keywords.resource"
+    },
+    {
+      "keyword_name": "Dashboard Should Be Visible",
+      "arguments": [],
+      "argument_count": 0,
+      "source": "web_keywords.resource",
+      "file_path": "resources/web_keywords.resource"
+    }
+  ],
+  "candidate_script": "*** Settings ***\nDocumentation    Login_Positive_Suite\nResource    resources/web_keywords.resource\n\n*** Test Cases ***\nValid User Can Log In\n    [Documentation]    Source item 101: Verify that a valid user can log in successfully.\n    [Tags]    source_id_101\n    Open Login Page\n    Submit Login Credentials    demo_user    demo_password\n    Dashboard Should Be Visible\n"
+}

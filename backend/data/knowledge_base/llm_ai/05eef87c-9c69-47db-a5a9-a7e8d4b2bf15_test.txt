@@ -1,0 +1,5 @@
+This is a test document for verification of RAG knowledge base custom uploads.
+Python is a high-level programming language. It is known for its readability and simple syntax.
+Variables in Python do not require explicit declaration to reserve memory space.
+OOP stands for Object-Oriented Programming. In Python, everything is an object.
+This is a source file for testing if RAG can retrieve and attribute this source text.

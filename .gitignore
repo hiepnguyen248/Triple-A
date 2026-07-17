@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+venv/
+.venv/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# Local environment and runtime state
+.env
+backend/.env
+frontend/.env
+*.log
+backend/backend.out.log
+backend/backend.err.log
+
+# Local app data generated at runtime
+backend/data/local_db/
+backend/data/uploads/
+backend/data/robot_scripts/
+backend/rag_data/
+rag_data/
+backend/scratch_payload.json
+backend/evaluation/reports/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

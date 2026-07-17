@@ -1,0 +1,27 @@
+{
+  "id": "missing_keyword_review",
+  "suite_name": "Missing_Keyword_Review_Suite",
+  "description": "A case that should be flagged because the script calls a keyword absent from the catalog.",
+  "test_items": [
+    {
+      "id": 102,
+      "name": "User can reset password",
+      "summary": "Verify password reset request can be submitted.",
+      "test_steps": [
+        { "action": "Open forgot password page", "expected": "Forgot password page is displayed" },
+        { "action": "Submit registered email", "expected": "Reset email is sent" }
+      ]
+    }
+  ],
+  "keyword_records": [
+    {
+      "keyword_name": "Open Forgot Password Page",
+      "arguments": [],
+      "argument_count": 0,
+      "source": "auth_keywords.resource",
+      "file_path": "resources/auth_keywords.resource"
+    }
+  ],
+  "candidate_script": "*** Settings ***\nDocumentation    Missing_Keyword_Review_Suite\nResource    resources/auth_keywords.resource\n\n*** Test Cases ***\nUser Can Reset Password\n    [Documentation]    Source item 102: Verify password reset request can be submitted.\n    [Tags]    source_id_102\n    Open Forgot Password Page\n    Submit Password Reset Email    user@example.com\n",
+  "expected_status": "fail"
+}
